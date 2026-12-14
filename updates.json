@@ -1,0 +1,12 @@
+{
+ "pets": {
+  "version": "0.9.2",
+  "url": "https://raw.githubusercontent.com/jaco-human/pets-updates/main/update-app-0.9.2.zip",
+  "sha256": "db6f71fbd15499ad4eb12bd6b5695936a0590cb9fed56fdc9d49b64768c2d620"
+ },
+ "messenger": {
+  "version": "0.9.2",
+  "url": "https://raw.githubusercontent.com/jaco-human/pets-updates/main/update-app-0.9.2.zip",
+  "sha256": "db6f71fbd15499ad4eb12bd6b5695936a0590cb9fed56fdc9d49b64768c2d620"
+ }
+}
